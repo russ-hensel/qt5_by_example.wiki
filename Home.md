@@ -1,10 +1,15 @@
 Welcome to the qt5_by_example wiki!
 
-I am setting up the wiki.  It is blank but it is for anyone who wants to contribute.
+We have big plans for this Wiki: we hope to turn it into a book that combined with the code
+here will be a good place to learn a lot about Qt.
 
-But I am not sure how to give permission, maybe later.
+The working title of the book is "What We Know about QT".  This title because we are only going
+to cover what we have learned from writing QT applications and doing a bit of research.
 
-Working title for book: "What we've learned about QT5"
+If you know something about QT and would like to contribute we are very open to that.
+
+But I am not sure how to give permission to edit the wiki, working on it.
+ 
 
 * [[Installing QT5 for Python]]
 * [[Using QT Example Tabs]]
