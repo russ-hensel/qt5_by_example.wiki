@@ -1,4 +1,4 @@
-Welcome to the qt5_by_example wiki!
+Welcome to the qt5_by_example wiki!  --- We are still pre alpha, come back later.
 
 We have big plans for this Wiki: we hope to turn it into a book that combined with the code
 here will be a good place to learn a lot about Qt.
