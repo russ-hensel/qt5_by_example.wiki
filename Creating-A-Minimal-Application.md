@@ -18,15 +18,9 @@ then modified it for my style of qt applications.
 
 Here is what i got:
 
-fix me /mnt/WIN_D/russ/0000/python00/python3/_projects/qt5_by_example/misc/basic_app.py
-qt5_by_example/basic_app.py at main · russ-hensel/qt5_by_example
-https://github.com/russ-hensel/qt5_by_example/blob/main/basic_app.py
-
 [[https://github.com/russ-hensel/qt5_by_example/blob/main/basic_app.py]]
 
 you should open it in some IDE ( Spyder would be Best), read it, and run it.
-
-
 
 
 The basic idea is to create an application thing:
