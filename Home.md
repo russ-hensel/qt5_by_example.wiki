@@ -13,6 +13,9 @@ But I am not sure how to give permission to edit the wiki, working on it.
 
 * [[Installing QT5 for Python]]
 * [[Using QT Example Tabs]]
+
+* [[Creating A Minimal Application]]
+
 * [[Just a Button]]
 
 * [[Parsing JSON]] with QT
