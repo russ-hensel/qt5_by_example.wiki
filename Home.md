@@ -15,9 +15,11 @@ But I am not sure how to give permission to edit the wiki, working on it.
 * [[Using QT Example Tabs]]
 
 * [[Creating A Minimal Application]]
-
-* [[Just a Button]]
-
+* [[Minimal Application with Just a Button]]
+* [[What We Know About QPushButtons]]
+* [[What We Know About QLineEdit]]
+* [[What We Know About QCheckBox]]
+* [[What We Know About QListWidget]]
 * [[Parsing JSON]] with QT
 * [[Generating JSON]] with QT
 * [[SQL with QT]]: Databases with the QT SQL APIs
