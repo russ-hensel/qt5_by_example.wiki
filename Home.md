@@ -8,11 +8,6 @@ to cover what we have learned from writing QT applications and doing a bit of re
 
 If you know something about QT and would like to contribute we are very open to that.
 
-But I am not sure how to give permission to edit the wiki, working on it.
- 
-
-
-
 
 Introduction ---------  
 * [[Who This Book is For]]
