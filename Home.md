@@ -23,3 +23,6 @@ But I am not sure how to give permission to edit the wiki, working on it.
 * [[Parsing JSON]] with QT
 * [[Generating JSON]] with QT
 * [[SQL with QT]]: Databases with the QT SQL APIs
+
+
+* [[Russ Notes]]: what it says
