@@ -3,16 +3,20 @@ Welcome to the qt5_by_example wiki!  --- We are still pre alpha, come back later
 We have big plans for this Wiki: we hope to turn it into a book that combined with the code
 here will be a good place to learn a lot about Qt.
 
-The working title of the book is "What We Know about QT".  This title because we are only going
+The working title of the book is "What We Know about QT5".  This title because we are only going
 to cover what we have learned from writing QT applications and doing a bit of research.
 
 If you know something about QT and would like to contribute we are very open to that.
+
+This app is about QT5 which is nearing end of life.  When that happens we will convert to 
+some version of QT6 and keep this app as an archive and keep going on the new QT6_By_Example and
+What We Know about QT6
 
 
 Introduction ---------  
 * [[Who This Book is For]]
 * [[What This Book Is]]
-* [[How to Use this Book]]  
+* [[How to Use this Book]]  .dir_for_tabs
 
 
 
