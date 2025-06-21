@@ -33,6 +33,9 @@ Reference ---------
 * [[Generating JSON]] with QT
 * [[SQL with QT]]: Databases with the QT SQL APIs
 
+Hows This App Works ---------  
+* [[QT5_By_Example Design]]
+
 Notes for Authors  ---------  
 * [[Russ Notes]]: what it says
 * [[David Notes]]: what it says
