@@ -36,6 +36,7 @@ Reference ---------
 * [[Parsing JSON]] with QT
 * [[Generating JSON]] with QT
 * [[SQL with QT]]: Databases with the QT SQL APIs
+* [[What We Know About QSqlQuery]]  
 
 Hows This App Works ---------  
 * [[QT5_By_Example Design]]
