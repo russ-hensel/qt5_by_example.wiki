@@ -9,3 +9,5 @@ Since the widget is not visible there is not much to do in terms of mutating the
 button.  Instead we have dedicated buttons that do what they say.  For more detail read the code.
 
 Included are...... 
+
+This widget has almost the same name as QSqlQueryModel but that is a different widget, we have it in another tab.
