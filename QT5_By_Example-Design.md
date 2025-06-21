@@ -9,3 +9,9 @@ to build the rest of the applications.
 
 The tabs are tracked and built by scanning directories for files/modules that hold tabs. 
 They are then entered into a sqlite db which is then hooked up to to the user interface.
+
+Each tab is created from a base tab qt5_by_example/tab_base.py at main · russ-hensel/qt5_by_example
+[[https://github.com/russ-hensel/qt5_by_example/blob/main/tab_base.py]] which has some of the
+infrastructure to support the example tabs.  
+
+For the sql widgets there is a second sqlite db.
