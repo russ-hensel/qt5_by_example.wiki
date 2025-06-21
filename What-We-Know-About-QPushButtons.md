@@ -1,48 +1,42 @@
-What we about pushbuttons
+ 
+A pushbutton or QPushButton is a more or less rectangular area on a GUI that typically:
+    * has a label like "Push Me"
+    * causes something to happen when pushed -- like the application get smaller on the screen
+    * visually seems to push down when clicked and pop back up again when released.
 
-( how to use the application )
-it is on a tab
+It is a lot like a QLineEdit, but that widget is normally for single line text edit, or QLable which is normally for
+single line text display.  If you want to be clever you can sometimes substitute one for the other,
+but this is usually a bad idea.
 
-what tab
-
------
 Now we will look deeper into the topic of buttons, and talk a bit about how
 buttons share many features with many other widgets.
 
 After a widget is created we can change may of its characteristics ( and some of these can
 also be set up in its __init__, but changing at runtime is more general )
 
-So many of these characteristics are related to appearance:
+These characteristics are part of the widgets state.  Some related to appearance. For example:
 
-size
-font
-colors
+* size 
+* font
+* colors
 
-others are related to state 
+Others are related to user actions the widget can detect and act on  
 
-mutate/examine 
+* button press 
+* get focus
 
-You can dive into the documentation for these and find them yourself, but for many
-of the more common ones see the
+Different widget may have different appearance and action states, depending on their intended use.
 
->>search qt_5_by_example buttons
+Interaction to try on this tab:
 
---- digression:  how to find use this example code
+ * button press
 
->>search finding code in qt_5_by_example
+To see and change the state use the mutate/examine button and read the code in the mutate_x methods.  
+the documentation is in the code.  Coverage is not complete, work continues.
 
-
-
-
-class ButtonTab.__build_gui_widgets( )
------
-
-interact 
-break and read the code
-
-some discussion
-
-and that is the end of this example 
+You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
+ 
+  
 
 
 
