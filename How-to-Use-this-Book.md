@@ -1,3 +1,14 @@
+Much of the structure of the book is meant to be a reference on how
+to use each type of widget.  It goes one widget at a time.
+So it is not, in general, a tutorial.
+
+But we start with a very brief tutorial which encompasses a series
+of widgets, because you cannot really have an interface with just
+one widget, it takes a village.
+
+
+Before you can really begin you need to set yourself up:
+
 Download the application ( we recommend the zip file ..... )
 and unzip it.
 
