@@ -40,6 +40,7 @@ Reference ---------
 
 Hows This App Works ---------  
 * [[QT5_By_Example Design]]
+* [[Preferences]]  
 
 Notes for Authors  ---------  
 * [[Russ Notes]]: what it says
