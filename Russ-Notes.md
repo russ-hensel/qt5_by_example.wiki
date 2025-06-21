@@ -2,9 +2,9 @@
 * [[What This Book Is]]  
 * [[How to Use this Book]] 
 
-* [[How to Use this Book]] 
+* [[What We Know About QSqlQuery]]   
 
-* [[How to Use this Book]] 
+* [[ ]] 
 
 Hows This App Works ---------  
 * [[QT5_By_Example Design]]
