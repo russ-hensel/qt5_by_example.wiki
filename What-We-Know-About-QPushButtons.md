@@ -36,6 +36,8 @@ in your own IDE.
 Interaction to try on this tab:
 
  * button press
+ * hover look for tool tips
+ * poke around -- do not forget to look 
 
 To see and change the state use the mutate/examine button and read the code in the mutate_x methods.  
 the documentation is in the code.  Coverage is not complete, work continues.
