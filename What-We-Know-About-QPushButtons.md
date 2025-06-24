@@ -1,8 +1,9 @@
  
 A pushbutton or QPushButton is a more or less rectangular area on a GUI that typically:
-    * has a label like "Push Me"
-    * causes something to happen when pushed -- like the application get smaller on the screen
-    * visually seems to push down when clicked and pop back up again when released.
+
+* has a label like "Push Me" 
+* causes something to happen when pushed -- like the application get smaller on the screen 
+* visually seems to push down when clicked and pop back up again when released. 
 
 It is a lot like a QLineEdit, but that widget is normally for single line text edit, or QLable which is normally for
 single line text display.  If you want to be clever you can sometimes substitute one for the other,
@@ -26,6 +27,11 @@ Others are related to user actions the widget can detect and act on
 * get focus
 
 Different widget may have different appearance and action states, depending on their intended use.
+
+The code for the tab is: qt5_by_example/tabs/basic_widgets/tab_button.py at main · russ-hensel/qt5_by_example
+https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_button.py but is better viewed
+in your own IDE.
+
 
 Interaction to try on this tab:
 
