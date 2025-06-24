@@ -28,8 +28,9 @@ Others are related to user actions the widget can detect and act on
 
 Different widget may have different appearance and action states, depending on their intended use.
 
-The code for the tab is: qt5_by_example/tabs/basic_widgets/tab_button.py at main · russ-hensel/qt5_by_example
-https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_button.py but is better viewed
+The code for the tab is: qt5_by_example/tabs/basic_widgets/tab_q_push_button.py at main · russ-hensel/qt5_by_example
+https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
+ but is better viewed
 in your own IDE.
 
 
