@@ -10,7 +10,7 @@ one widget, it takes a village.
 Before you can really begin you need to set yourself up:
 
 Download the application ( we recommend the zip file ..... )
-and unzip it.
+and unzip it. ( https://github.com/russ-hensel/qt5_by_example )
 
 Put the whole thing in your development/IDE environment, we use
 ...../qt5_by_example as its root directory  
