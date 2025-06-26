@@ -9,6 +9,10 @@ one widget, it takes a village.
 
 Before you can really begin you need to set yourself up:
 
+Get a good IDE to work in, Idle can do it but a more advanced one is probably better.
+We used Spyder from Anaconda and recommend it.  That is the IDE we will refer to but
+others should work if you prefer.
+
 Download the application ( we recommend the zip file ..... )
 and unzip it. ( https://github.com/russ-hensel/qt5_by_example )
 
