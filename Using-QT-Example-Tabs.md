@@ -1,5 +1,21 @@
 Running the Examples:
 
+Finding the Example:
+    The first tab in the application implements a key word search of the tabs.
+    Key words include both the names ( an parts of names, QPushButton also has the key word button ) and
+    often some function of the widget.  A widget list may be used to insert a word into the key word search 
+    field.
+
+  
+    More about the search
+         ......
+    Search Results
+         The results list is fairly intuitive but note that it also lists the module name of the tab,
+          this is usually scrolled off to the right, out of sight.
+   
+          Clicking on a result opens the tab ( which also can be closed with the X on the tab )
+
+
 The example tabs typically have 3 parts
 
     A part with the widgets of interest where you can try interactions with the widgets.
