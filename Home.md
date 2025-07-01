@@ -27,7 +27,7 @@ Tutorial ---------
 * [[Creating A Minimal Application]]
 * [[Minimal Application with Just a Button]]
 
-Reference ---------  
+Widget Reference ---------  
 * [[Using QT Example Tabs]]
 
 
@@ -42,7 +42,17 @@ Reference ---------
 
 Hows This App Works ---------  
 * [[QT5_By_Example Design]]
+* [[Code Like Real Python]] 
+* [[Code Descended from TabReBase]] ]] 
 * [[Preferences]]  
+
+Code Like Real Python ---------  
+* [[]] 
+* [[Code Like Real Python]] 
+
+Code Based On Books ---------  
+* [[Fitz Book]] 
+
 
 Notes for Authors  ---------  
 * [[Russ Notes]]: what it says
