@@ -19,7 +19,7 @@ Introduction ---------
 * [[Who This Book is For]]
 * [[What This Book Is]]
 * [[How to Use this Book]]  .dir_for_tabs
-
+* [[How to Use the Wat Inspector]]
 
 
 Tutorial ---------  
@@ -43,7 +43,8 @@ Widget Reference ---------
 Hows This App Works ---------  
 * [[QT5_By_Example Design]]
 * [[Code Like Real Python]] 
-* [[Code Descended from TabReBase]] ]] 
+* [[Code Descended from TabReBase]]  
+* [[Code Descended from TabBase]]  
 * [[Preferences]]  
 
 Code Like Real Python ---------  
