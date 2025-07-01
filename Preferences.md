@@ -13,14 +13,45 @@ we will briefly discuss two aspects of this:
 Some useful parameters or groups of parameters
 As usual in the application you should read the code, only the highest level explanation is in this Wiki.
 
-*Variables that control what tabs you see:
+* Variables that control what tabs you see: 
+  * dir_for_tabs        
+  * min_complete  
+  * default_search     = "qq"
+  * do_search_on_init  = True
 
-** dir_for_tabs        
+* Logging
+  * self.logging_level      = logging.INFO
+ 
+  * pylogging_fn        file name for the python logging
+
+
+  * log_mode          controls if you get a new log on each startup
+  * logger_id         an id in the log file 
 
 
 
+* Application appearance
 
+  * qt_width           controls size of app
+  * qt_height          
+  * ...       
+
+  * wat_qt_width       controls size of wat inspector
+  * wat_qt_height      0
+  * ... 
+         
+
+* External Editor
+
+  * text_editor        name of system editor 
 
 
 
 Some complications in the object
+* External Editor
+
+  * text_editor        name of system editor 
+
+
+
+
