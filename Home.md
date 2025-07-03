@@ -41,12 +41,6 @@ Widget Reference ---------
     * [[SQL with QT]]: Databases with the QT SQL APIs
     * [[What We Know About QSqlQuery]]  
 
-Hows This App Works Internals ---------  
-* [[QT5_By_Example Design]]
-* [[Code Like Real Python]] 
-* [[Code Descended from TabReBase]]  
-* [[Code Descended from TabBase]]  
-* [[Preferences]]  
 
 Code Like Real Python ---------  
 * [[]] 
@@ -54,12 +48,21 @@ Code Like Real Python ---------
 * [[Building a GUI Desktop Calculator]]
 
 Code Based On Books ---------  
-* [[]]
 * [[Fitz Book]] 
 
 Other Code of Interest 
 * [[Other Code of Interest ]]
 * [[Matplotlib Integration]]
+
+
+Hows This App Works Internals ---------  
+* [[QT5_By_Example Design]]
+* [[Code Like Real Python]] 
+* [[Code Descended from TabReBase]]  
+* [[Code Descended from TabBase]]  
+* [[Preferences]]  
+
+
 
 Notes for Authors  ---------  
 * [[Russ Notes]]: what it says
