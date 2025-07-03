@@ -26,6 +26,7 @@ Tutorial ---------
 * [[Installing QT5 for Python]]
 * [[Creating A Minimal Application]]
 * [[Minimal Application with Just a Button]]
+* [[Other References]]
 
 Widget Reference ---------  
 * [[Using QT Example Tabs]]
