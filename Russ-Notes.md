@@ -4,7 +4,7 @@
 * [[No Wiki Entry Yet]] 
 * [[What We Know About QSqlQuery]]   
 * [[What We Know About QTextEdit]]   
-* [[What We Know About QLineEdit]]   
+* [[Widget Reference]]   
 
 * [[ ]] 
 
