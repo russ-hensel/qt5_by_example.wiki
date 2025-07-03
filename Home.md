@@ -51,6 +51,7 @@ Hows This App Works ---------
 Code Like Real Python ---------  
 * [[]] 
 * [[Code Like Real Python]] 
+* [[Building a GUI Desktop Calculator]]
 
 Code Based On Books ---------  
 * [[]]
