@@ -8,5 +8,10 @@ If you want to install qt5 some other way there is lots out there on the web.
 
 If you find something that works well for you please add it to this page.
 
+ 
+ *Related Tabs: 
+    *[[Building a GUI Desktop Calculator]]  
+
 
 Contributions from others:
+
