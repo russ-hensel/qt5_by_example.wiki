@@ -52,8 +52,12 @@ Code Like Real Python ---------
 * [[Code Like Real Python]] 
 
 Code Based On Books ---------  
+* [[]]
 * [[Fitz Book]] 
 
+Other Code of Interest 
+* [[Other Code of Interest ]]
+* [[Matplotlib Integration]]
 
 Notes for Authors  ---------  
 * [[Russ Notes]]: what it says
