@@ -5,6 +5,8 @@ https://realpython.com/python-pyqt-gui-calculator/
 
 It is a nice introduction to the whole process of building a simple but complete QT application.
 
+It also includes information on installing QT.
+
 Our code has several different layouts similar to the ones presented in the tutorial.  We use our
 own base tab widget instead of a main window so we can have all the code in one tab rather than separate
 files and applications.  For best results we recommend that you do read the material on the Real Python Site.
