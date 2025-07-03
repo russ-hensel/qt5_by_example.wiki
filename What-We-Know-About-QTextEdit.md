@@ -1,5 +1,5 @@
   
-A line edit or QTexEdit is a more or less rectangular area on a GUI that typically:
+A line edit or QTextEdit is a more or less rectangular area on a GUI that typically:
 
 * has space for user input and is use for that
 * has multiple lines
