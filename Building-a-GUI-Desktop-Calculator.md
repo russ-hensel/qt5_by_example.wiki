@@ -1,7 +1,15 @@
+This tab has code inspired by:
+
 Python and PyQt: Building a GUI Desktop Calculator – Real Python
 https://realpython.com/python-pyqt-gui-calculator/
 
+It is a nice introduction to the whole process of building a simple but complete QT application.
 
+Our code has several different layouts similar to the ones presented in the tutorial.  We use our
+own base tab widget instead of a main window so we can have all the code in one tab rather than separate
+files and applications.  For best results we recommend that you do read the material on the Real Python Site.
+
+See the code in your IDE or 
 qt5_by_example/tabs/real_python/tab_q_real_python_1.py at main · russ-hensel/qt5_by_example
 https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/real_python/tab_q_real_python_1.py
 
