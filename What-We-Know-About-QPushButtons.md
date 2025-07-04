@@ -44,9 +44,9 @@ To see and change the state use the mutate/examine button and read the code in t
 the documentation is in the code.  Coverage is not complete, work continues.
 
 You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
- 
+![Alt text](https://github.com/username/repository-name/blob/main/path/to/image.png?raw=true) 
   
-
+![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
 
 
 
