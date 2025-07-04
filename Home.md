@@ -27,17 +27,19 @@ Tutorial ---------
 * [[Creating A Minimal Application]]
 * [[Minimal Application with Just a Button]]
 * [[Other References]]
+* [[Using QT Example App]]
 * [[Using QT Example Tabs]]
 
 Widget Reference ---------  
 * [[Widget Reference]] Including ( and more use this link ) 
-    * [[What We Know About QTextEdit]]] 
     * [[What We Know About QPushButtons]]
     * [[What We Know About QLineEdit]]
     * [[What We Know About QCheckBox]]
     * [[What We Know About QListWidget]]
+    * [[What We Know About QTextEdit]]] 
     * [[Parsing JSON]] with QT
     * [[Generating JSON]] with QT
+
     * [[SQL with QT]]: Databases with the QT SQL APIs
     * [[What We Know About QSqlQuery]]  
 
