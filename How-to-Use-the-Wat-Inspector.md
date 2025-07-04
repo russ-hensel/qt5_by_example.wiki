@@ -1,3 +1,16 @@
+<details>
+<summary>Table of Contents</summary>
+
+- [Introduction](#introduction)
+- [Buttons at the Top](#buttons-at-the-top)
+ 
+ 
+- [ScreenShot](#screenshot)
+
+</details>
+
+## Introduction
+
 The Wat Inspector is an inspection app ( or introspection app ) derived from ..... which gives that app a GUI.  We have a button on most tabs to facilitate inspection of its objects.
 
 an image would be nice.
@@ -5,13 +18,13 @@ an image would be nice.
 At the top of the dialog are 2 lists, one for global objects one for local.  Click on a variable to inspect it.  The results
 appear in the message area below.
 
-
-
-
 Because the code for an exercise is largely tucked away under self we often localize some of the code with things like
+<pre>
+self_button  = self.button 
+</pre>
+so you can see the variable as a local variable
 
-self_button  = self.button so you can see the variable as a local.
-
+## Buttons at the Top
 * Buttons at top 
     * Where  -- 
     * Cust Inspect -- 
@@ -20,6 +33,7 @@ self_button  = self.button so you can see the variable as a local.
     * Obj Source -- 
     * Eval -- use eval to evaluate text in line edit to the right 
 
+## Buttons at the Bottom
 * Buttons at bottom -- operate on text in message box above the buttons 
     * Up
     * Down
@@ -30,3 +44,6 @@ self_button  = self.button so you can see the variable as a local.
     * Help -- open help info, could be text or this page or something else ( may need parameter as above )
     * Ok or Done -- what it says
   
+## Screenshot
+  
+![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
