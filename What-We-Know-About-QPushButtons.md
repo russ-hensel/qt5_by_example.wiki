@@ -1,4 +1,18 @@
+<details>
+<summary>Table of Contents</summary>
+
+- [Introduction](#introduction)
+- [Interactions](#interactions)
  
+- [ScreenShot](#screenshot)
+
+</details>
+
+ 
+  
+
+## Introduction
+Content here...
 A pushbutton or QPushButton is a more or less rectangular area on a GUI that typically:
 
 * has a label like "Push Me" 
@@ -30,10 +44,11 @@ Different widget may have different appearance and action states, depending on t
 
 The code for the tab is: qt5_by_example/tabs/basic_widgets/tab_q_push_button.py at main · russ-hensel/qt5_by_example
 https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
- but is better viewed
-in your own IDE.
+ but is better viewed in your own IDE.  Also NOTE: this code is our reference for how a tab should be written and is
+documented by comments in the code, both the framework and the code relavant to the widges of interest.  The framework code
+is not documented as well in other tabs.  See [[Tab Framework Code]]
 
-
+## Interactions
 Interaction to try on this tab:
 
  * button press
@@ -44,7 +59,8 @@ To see and change the state use the mutate/examine button and read the code in t
 the documentation is in the code.  Coverage is not complete, work continues.
 
 You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
-![Alt text](https://github.com/username/repository-name/blob/main/path/to/image.png?raw=true) 
+
+## Screenshot
   
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
 
