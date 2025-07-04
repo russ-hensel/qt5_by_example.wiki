@@ -53,16 +53,16 @@ More imports than are needed.
  
 <pre>
 class QPushButtonTab( tab_base.TabBase ):
-    def __init__( ):
+    def __init__(self):
 </pre>
 The tab's class and init.  All framework, no exercise code.
 
-</pre>
-    def _build_gui_widgets(   ):
 <pre>
+    def _build_gui_widgets(self, main_layout):
+</pre>
 Basic creation for the widgets of interest, along with a bit of framework code, it should be clear which is which.  Read it for the exercise.
 <pre>
-    def mutate_0( self ):
+    def mutate_0(self):
 </pre>
 Code for the excise using a bit of the framework for messaging.  Read it for the exercise.
 <pre>
