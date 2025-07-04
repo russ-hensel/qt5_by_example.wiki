@@ -19,7 +19,7 @@ Introduction ---------
 * [[Who This Book is For]]
 * [[What This Book Is]]
 * [[How to Use this Book]]  .dir_for_tabs
-* [[How to Use the Wat Inspector]]
+
 
 
 Tutorial ---------  
@@ -29,6 +29,7 @@ Tutorial ---------
 * [[Other References]]
 * [[Using QT Example App]]
 * [[Using QT Example Tabs]]
+* [[How to Use the Wat Inspector]]
 
 Widget Reference ---------  
 * [[Widget Reference]] Including ( and more use this link ) 
