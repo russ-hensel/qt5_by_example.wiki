@@ -3,8 +3,7 @@
 
 - [Introduction](#introduction)
 - [Buttons at the Top](#buttons-at-the-top)
- 
- 
+- [Buttons at the Bottom](#buttons-at-the-bottom)
 - [ScreenShot](#screenshot)
 
 </details>
@@ -13,7 +12,7 @@
 
 The Wat Inspector is an inspection app ( or introspection app ) derived from ..... which gives that app a GUI.  We have a button on most tabs to facilitate inspection of its objects.
 
-an image would be nice.
+an image would be nice. <!-- This text is hidden and won't appear in the rendered wiki -->
 
 At the top of the dialog are 2 lists, one for global objects one for local.  Click on a variable to inspect it.  The results
 appear in the message area below.
