@@ -5,7 +5,7 @@
 * [[What We Know About QSqlQuery]]   
 * [[What We Know About QTextEdit]]   
 * [[Markdown CS]]   
-* [TemplatePage]] 
+* [[TemplatePage]] 
 * [[Markdown CS TOC Manual]] 
 * [[Markdown CS TOC HTML]]    
 
