@@ -1,4 +1,19 @@
-Running the Examples:
+<details>
+<summary>Table of Contents</summary>
+
+- [Introduction](#introduction)
+- [Fix Me](#buttons-at-the-top)
+- [Buttons at the Bottom](#buttons-at-the-bottom)
+- [ScreenShot](#screenshot)
+
+</details>
+
+## Introduction
+
+  <!-- This text is hidden and won't appear in the rendered wiki -->
+
+
+Finding and Running the Examples:
 
 Finding the Example:
     The first tab in the application implements a key word search of the tabs.
@@ -71,5 +86,5 @@ Reading the Code ( and finding it ):
 * The code of interest, for widget reference tabs this is code related to the widget the tab is covering.
 
 ## Screenshot
-  
+ ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough )  
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
