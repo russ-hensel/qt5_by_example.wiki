@@ -1,7 +1,7 @@
 * [[Who This Book is For]]  
 * [[What This Book Is]]  
 * [[How to Use this Book]] 
-* [[No Wiki Entry Yet]] 
+* [[StyleGuide]] 
 * [[What We Know About QSqlQuery]]   
 * [[What We Know About QTextEdit]]   
 * [[Markdown CS]]   
