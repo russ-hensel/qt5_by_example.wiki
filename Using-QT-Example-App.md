@@ -11,3 +11,7 @@ When the Application opens, it typically has two tabs, the "Select Tab" and the 
 
 for the use of individual tabs.
 [Using QT Example Tabs](https://github.com/russ-hensel/qt5_by_example/wiki/Using-QT-Example-Tabs)
+
+## Screenshot
+  
+![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
