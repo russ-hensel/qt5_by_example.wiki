@@ -70,3 +70,6 @@ Reading the Code ( and finding it ):
 *  Use of widgets that are not the focus of the tab.  To make a tab you need a variety of widgets.  The ones in supporting roles should, again not be a distraction.
 * The code of interest, for widget reference tabs this is code related to the widget the tab is covering.
 
+## Screenshot
+  
+![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
