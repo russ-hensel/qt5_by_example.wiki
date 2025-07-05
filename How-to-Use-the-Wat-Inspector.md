@@ -45,5 +45,5 @@ so you can see the variable as a local variable
     * Ok or Done -- what it says
   
 ## Screenshot
-  
+  ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough )
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
