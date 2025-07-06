@@ -28,9 +28,8 @@ Others are related to user actions the widget can detect and act on
 
 Different widget may have different appearance and action states, depending on their intended use.
 
-The code for the tab is:  .....
- but is better viewed
-in your own IDE.
+You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
+ but is better viewed in your own IDE.
 
 
 Interaction to try on this tab:
