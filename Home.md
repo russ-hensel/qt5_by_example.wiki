@@ -38,6 +38,8 @@ Widget Reference ---------
     * [[What We Know About QCheckBox]]
     * [[What We Know About QListWidget]]
     * [[What We Know About QTextEdit]]] 
+    * [[What We Know About QGridLayout]]
+    * [[What We Know About QHBoxLayout and QHBoxLayout]]
     * [[Parsing JSON]] with QT
     * [[Generating JSON]] with QT
 
