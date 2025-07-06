@@ -9,10 +9,14 @@
 </details>
 
 ## Introduction
+We are just starting on this example and its documentation... more coming soon 
 
-The .......
 
-You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
+The QGridLayout is used to layout other widgets in a grid according to x, y like coordinates.
+Unlike other widgets but like other layouts mutating QGridLayout after widgets have been added to it is frought, so the example
+buttons open new windows for each new variant on layout.
+
+You can find the code at will be fixed soon: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
 
 
 
