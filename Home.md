@@ -37,6 +37,8 @@ Widget Reference ---------
     * [[What We Know About QLineEdit]]
     * [[What We Know About QCheckBox]]
     * [[What We Know About QListWidget]]
+    * [[What We Know About QComboBox]]
+    * [[What We Know About QDateEdit]]
     * [[What We Know About QLable]]
     * [[What We Know About QTextEdit]]] 
     * [[What We Know About QGridLayout]]
