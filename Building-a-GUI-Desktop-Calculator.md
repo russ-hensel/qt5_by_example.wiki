@@ -30,4 +30,5 @@ https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/real_python/tab_q_r
 
 ## ScreenShot
 ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough -- running the application is the best way to see the screen )
+
 <img src="https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
