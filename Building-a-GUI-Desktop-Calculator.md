@@ -1,3 +1,16 @@
+<details>
+<summary>Table of Contents</summary>
+
+- [Introduction](#introduction)
+- [Buttons at the Top](#buttons-at-the-top)
+- [Buttons at the Bottom](#buttons-at-the-bottom)
+- [ScreenShot](#screenshot)
+
+</details>
+
+## Introduction
+
+
 This tab has code inspired by:
 
 Python and PyQt: Building a GUI Desktop Calculator – Real Python
@@ -15,4 +28,6 @@ See the code in your IDE or
 qt5_by_example/tabs/real_python/tab_q_real_python_1.py at main · russ-hensel/qt5_by_example
 https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/real_python/tab_q_real_python_1.py
 
-
+## ScreenShot
+( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough -- running the application is the best way to see the screen )
+<img src="https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png" width="50%"  >
