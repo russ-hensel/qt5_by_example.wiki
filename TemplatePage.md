@@ -10,7 +10,8 @@
 
 ## Introduction
 
-The .......
+This is the template for a wiki page... this page and perhaps the tab it refers to is not yet finished.  This needs
+to be edited to completion.
 
 You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
 
@@ -36,5 +37,5 @@ more_text
  
   
 ## Screenshot
-( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough )
+( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough, run the app to see the real thing )
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
