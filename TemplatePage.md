@@ -39,3 +39,18 @@ more_text
 ## Screenshot
 ( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough, run the app to see the real thing )
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
+
+
+----Purpose/Functionality
+........Widgets included
+---- User interaction
+---- Discussion
+---- Ask a ChatBot
+---- Ideas for Improvement
+
+---- Purpose/Functionality
+---- Ask a ChatBot
+---- Ideas for Improvement
+
+
+
