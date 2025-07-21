@@ -2,9 +2,13 @@
 <summary>Table of Contents</summary>
 
 - [Introduction](#introduction)
-- [Buttons at the Top](#buttons-at-the-top)
-- [Buttons at the Bottom](#buttons-at-the-bottom)
-- [ScreenShot](#screenshot)
+- [Find](#Find)
+- [Run](#Run)
+- [Read](#Read)
+- [Copy](#Copy)
+- [Paste](#Paste)
+- [Adapt](#Adapt)
+
 
 </details>
 
@@ -15,8 +19,10 @@ A bit more about each stage
 ## Introduction
 ## Find
 ## Run 
-## Read, 
-## Copy, 
+## Read
+So you are running the code in your IDE ( Spyder Recommended ) and now it is time to read the code.  You could find it through the wiki, a search of the source code or the easy way press the <breakpoint> button on the tab.  This will stop the code in your debugger in the bre4akpoint function of the tab of interest.  It should now be easy to track down the exact code.  Use the function names in the messages from the tab, or on the buttons of the tab for additional help.  Read the code.  The widgets are usually constructed in ..... and mutated and inspected in .....  Some tabs have additional methods, finding your widgets instance name can also be used to track down the code.  Read it
+we should have enough comments for you to be ready for the next operation, if not use the wiki-wiki button to find and read the wiki.
+## Copy
 ## Paste
 ## Adapt
 
