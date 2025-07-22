@@ -29,11 +29,7 @@ we should have enough comments for you to be ready for the next operation, if no
 ## Copy
 Locate the code of interest and copy it.  The reading step should help.
 ## Paste
-Pasete the code into your project.  The reading step should help you understand how to do this.  At this point you ( not us ) are responsible for the code.
+Paste the code into your project.  The reading step should help you understand how to do this.  At this point you ( not us ) are responsible for the code.
 ## Adapt
 The code is probably not 100% correct, names may need to be change.  Change them.  The code is now fully yours, and hopefully works as you intend.
-
  
-## Screenshot
-( note: keeping screenshot up to date is a task that still eludes us, hopefully this is close enough, run the app to see the real thing )
-![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/wat-inspector.png?raw=true))
