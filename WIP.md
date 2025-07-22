@@ -1,5 +1,5 @@
-
-dc  
+<pre>
+ dc  
 
         qlistwidget    tab_q_list_widget.py     QListWidget    
         qcheckbox      tab_q_check_box.py       QCheckBox
@@ -9,8 +9,9 @@ dc
 
         radio button    QRadioButton 
                         tab_q_radio_button.py 
-
-russ  
+    
+                    tab_q_sql_query.py 
+  russ  
         tab_q_combo_box.py
         tab_q_date_edit.py 
         tab_q_text_edit.py 
@@ -19,3 +20,5 @@ russ
 
 
         perhaps everything else unless david wants it 
+
+</pre>
