@@ -16,8 +16,7 @@ to be edited to completion.
 You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
 
 
-
-an image would be nice. <!-- This text is hidden and won't appear in the rendered wiki -->
+<!-- This text is hidden and won't appear in the rendered wiki 
 
  
 
@@ -52,5 +51,5 @@ more_text
 ---- Ask a ChatBot
 ---- Ideas for Improvement
 
-
+-->
 
