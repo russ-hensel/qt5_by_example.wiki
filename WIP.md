@@ -7,5 +7,15 @@ dc
         qlable         tab_q_label.py           QLable 
                         delete tab_label.py
 
+        radio button    QRadioButton 
+                        tab_q_radio_button.py 
+
 russ  
-        everything else   
+        tab_q_combo_box.py
+        tab_q_date_edit.py 
+        tab_q_text_edit.py 
+        tab_fitz.. all
+        tab_rp....all 
+
+
+        perhaps everything else unless david wants it 
