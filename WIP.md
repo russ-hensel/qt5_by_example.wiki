@@ -18,6 +18,7 @@
         tab_fitz.. all
         tab_rp....all 
          tab_q_groupbox.py
+        tab_q_context_menu.py    tab_context_menu.py 
 
         perhaps everything else unless david wants it 
 
