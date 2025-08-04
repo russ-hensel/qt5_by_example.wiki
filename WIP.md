@@ -17,7 +17,7 @@
         tab_q_text_edit.py 
         tab_fitz.. all
         tab_rp....all 
-
+         tab_q_groupbox.py
 
         perhaps everything else unless david wants it 
 
