@@ -18,7 +18,8 @@ This tab demonstrates and documents the use of the `QComboBox` widget in a PyQt5
 
 The key points:
 
-- Combo boxes show a list of values, only one of which is visible until clicked.
+- When clicked, combo boxes expand to show their entire list of values.
+- When one item on the list is clicked, combo boxes shrink to show only the one selected value.
 - They can be **editable**, meaning the user can type new values.
 - They emit signals when the user changes selection or enters text.
 - They can be modified at runtime, with items added, removed, or reloaded.
@@ -29,7 +30,7 @@ Like other tabs in this application, this is a **reference tab**, showing expect
 [qt5_by_example/tabs/basic_widgets/tab_q_combo_box.py](https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_combo_box.py)  
 💡 View it in your IDE for full effect.
 
-The documentation includes detailed comments in `_build_gui_widgets()` and the various `mutate_` methods. This is part of the tab documentation pattern used throughout the project. See also: `[[Tab Framework Code]]`.
+The documentation includes detailed comments in `_build_gui_widgets()` and the various `mutate_` methods. This is part of the tab documentation pattern used throughout the project. See also: [[Tab Framework Code]].
 
 ---
 
