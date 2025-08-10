@@ -10,12 +10,15 @@
 
 ## Introduction
 
-The QGridLayout is used to layout other widgets in a grid according to x, y like coordinates.  You can also specify how much of the grid each widget should occupy.
+IN DEVELOPMENT, SOME OF THIS IS REALLY ABOUT GRID LAYOUT
 
-Unlike other widgets but like other layouts mutating QGridLayout after widgets have been added to it is fought, so the example
+There is no QBoxLayout, box layouts come in two flavors the horizontal layout ( QHBoxLayout ) and the vertical version ( QVBoxLayout ).  Often one of these will be used not to layout visible widgets but rathere to hold other layouts.  We ofent use a QVBoxLayout to hold a series of QHBoxLayouts.  This gives something a bit like the QGridLayout [[What We Know About QGridLayout]] and makes it easy to layout from left to right and top to bottom.
+ 
+
+Unlike other widgets but like other layouts mutating QBoxLayouts after widgets have been added to it is fought, so the example
 buttons open new windows for each new variant on layout.
 
-You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/layouts/tab_grid_layout.py
+You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/layouts/tab_box_layout_window.py
  <!-- This text is hidden and won't appear in the rendered wiki -->
 
 
