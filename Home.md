@@ -65,6 +65,7 @@ Other Code of Interest
 
 Hows This App Works Internals ---------  
 * [[QT5_By_Example Design]]
+* [[Design of TabBase]]
 * [[Code Like Real Python]] 
 * [[Code Descended from TabReBase]]  
 * [[Code Descended from TabBase]]  
