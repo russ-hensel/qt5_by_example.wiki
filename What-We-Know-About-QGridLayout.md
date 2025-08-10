@@ -9,26 +9,15 @@
 </details>
 
 ## Introduction
-We are just starting on this example and its documentation... more coming soon 
 
+The QGridLayout is used to layout other widgets in a grid according to x, y like coordinates.  You can also specify how much of the grid each widget should occupy.
 
-The QGridLayout is used to layout other widgets in a grid according to x, y like coordinates.
-Unlike other widgets but like other layouts mutating QGridLayout after widgets have been added to it is frought, so the example
+Unlike other widgets but like other layouts mutating QGridLayout after widgets have been added to it is fought, so the example
 buttons open new windows for each new variant on layout.
 
-You can find the code at will be fixed soon: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/basic_widgets/tab_q_push_button.py
+You can find the code at: https://github.com/russ-hensel/qt5_by_example/blob/main/tabs/layouts/tab_grid_layout.py
+ <!-- This text is hidden and won't appear in the rendered wiki -->
 
-
-
-an image would be nice. <!-- This text is hidden and won't appear in the rendered wiki -->
-
- 
-
-Because the code for an exercise is largely tucked away under self we often localize some of the code with things like
-<pre>
-no_formatting here 
-</pre>
-more_text 
 
 ## First Row of Buttons
 Once a layout is created it can be difficult to modify ( mutate ) it by too much, particularity removing widgets.  So each button here creates a new top level widget to begin a whole new layout.  We do several different layouts, the last being the most general.  
