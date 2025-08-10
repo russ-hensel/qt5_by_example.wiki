@@ -3,10 +3,10 @@ feeling adventurous.  In any case this is an application/book for Python QT5 dev
 are one read on. 
 
 We have big plans for this Wiki: we hope to turn it into a book that combined with the code
-here will be a good place to learn a lot about Qt.
-
+here will be a good place to learn a lot about Qt. 
 The working title of the book is "What We Know about QT5".  This title because we are only going
-to cover what we have learned from writing QT applications and doing a bit of research.
+to cover what we have learned from writing QT applications and doing a bit of research.   There is a lot more to QT that we have not learned, yet.
+
 
 If you know something about QT and would like to contribute we are very open to that.
 
