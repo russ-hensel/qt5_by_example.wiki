@@ -12,6 +12,11 @@
 
 IN DEVELOPMENT, SOME OF THIS IS REALLY ABOUT GRID LAYOUT
 
+add this referenc
+PyQt Layouts: Create Professional-Looking GUI Applications – Real Python
+https://realpython.com/python-pyqt-layout/
+
+
 There is no QBoxLayout, box layouts come in two flavors the horizontal layout ( QHBoxLayout ) and the vertical version ( QVBoxLayout ).  Often one of these will be used not to layout visible widgets but rathere to hold other layouts.  We ofent use a QVBoxLayout to hold a series of QHBoxLayouts.  This gives something a bit like the QGridLayout [[What We Know About QGridLayout]] and makes it easy to layout from left to right and top to bottom.
  
 
