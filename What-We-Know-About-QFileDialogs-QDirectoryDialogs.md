@@ -1,3 +1,6 @@
+we have claud and grok, perhaps a person should edit it ,,,, coming at some point
+
+
 claud says
 
 
