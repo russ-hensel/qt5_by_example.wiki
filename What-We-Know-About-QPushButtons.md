@@ -3,13 +3,12 @@
 
 - [Introduction](#introduction)
 - [Interactions](#interactions)
- 
+- [AAI](#AAI)
 - [ScreenShot](#screenshot)
 
 </details>
 
- 
-  
+
 
 ## Introduction
 Content here...
@@ -59,8 +58,17 @@ To see and change the state use the mutate/examine button and read the code in t
 the documentation is in the code.  Coverage is not complete, work continues.
 
 You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
+## AAI
+Ask a simulated intelligence ( AI )  Sites like ChatGPT do a pretty good job on QT%.  Here is a prompt that we have found useful:
 
-## Screenshot
+Suppose you are an experienced Python QT5 developer.  I need help with a QT5 widget, QPushButton.
+I would like to modify the widget so that ..( the background color is red )...  Can you give me the code that will do that, please
+include a version that makes the change at create time, and another that makes the modification after the
+widget is created.  Please include error checking code, if applicable.
+
+ 
+## Screenshot 
+( May be a bit out of date, these are a pain to keep up.  We will not include for other tabs, just run the application )
   
 ![Alt text](https://github.com/russ-hensel/qt5_by_example/blob/main/misc/qpushbotton.png?raw=true))
 
