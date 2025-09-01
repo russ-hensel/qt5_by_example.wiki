@@ -11,7 +11,7 @@
 
 
 ## Introduction
-Content here...
+
 A pushbutton or QPushButton is a more or less rectangular area on a GUI that typically:
 
 * has a label like "Push Me" 
@@ -20,13 +20,13 @@ A pushbutton or QPushButton is a more or less rectangular area on a GUI that typ
 
 It is a lot like a QLineEdit, but that widget is normally for single line text edit, or QLable which is normally for
 single line text display.  If you want to be clever you can sometimes substitute one for the other,
-but this is usually a bad idea.
+but this is usually a bad idea, QLineEdit and QLable are not really expected to respond to clicks.
 
 Now we will look deeper into the topic of buttons, and talk a bit about how
 buttons share many features with many other widgets.
 
 After a widget is created we can change may of its characteristics ( and some of these can
-also be set up in its __init__, but changing at runtime is more general )
+also be set up in its __init__, but changing at runtime is a more general process )
 
 These characteristics are part of the widgets state.  Some related to appearance. For example:
 
@@ -52,12 +52,13 @@ Interaction to try on this tab:
 
  * button press
  * hover look for tool tips
- * poke around -- do not forget to look 
+ * poke around -- do not forget to look at the whole GUI for responses.
 
 To see and change the state use the mutate/examine button and read the code in the mutate_x methods.  
 the documentation is in the code.  Coverage is not complete, work continues.
 
 You can use the wat-inspect to find out more or dive into the documentation which is all over the web.
+
 ## AAI
 Ask a simulated intelligence ( AI )  Sites like ChatGPT do a pretty good job on QT5.  Here is a prompt that we have found useful:
 
