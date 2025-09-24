@@ -3,3 +3,5 @@ ways, but do not do it both ways at the same time ( as in one of the mutations )
 
 
 In this tab we have applied the menu to a qtext edit but it can be applied to any qwidget.
+
+In this example the code is in the widget holding an inner widget that has the menu, you might instead subclass the inner widget and put the code in it.  Perhaps we will code that in the future.
