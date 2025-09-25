@@ -22,4 +22,14 @@
 
         perhaps everything else unless david wants it 
 
+
 </pre>
+
+
+Open questions:
+
+* Do our "QT5 by example" demos work with QT for microcontrollers
+https://doc.qt.io/QtForMCUs/
+?
+* What's the next step to updating all the QT5 stuff to QT6?
+
