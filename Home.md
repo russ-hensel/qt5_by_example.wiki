@@ -27,6 +27,7 @@ Tutorial ---------
 * [[Creating A Minimal Application]]
 * [[Minimal Application with Just a Button]]
 * [[Other References]]
+* [[Installing QT Example App]]
 * [[Using QT Example App]]
 * [[Using QT Example Tabs]]
 * [[How to Use the Wat Inspector]]
