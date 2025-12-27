@@ -17,9 +17,10 @@ What We Know about QT6
 Introduction ---------  
 * [[Who This Book is For]]
 * [[What This Book Is]]
-* [[How to Use this Book]]  .dir_for_tabs
-
-
+* [[How to Use this Book]]  
+* [[Status App/Book/Wiki]] 
+ 
+ 
 
 Tutorial ---------  
 * [[Installing QT5 for Python]]
