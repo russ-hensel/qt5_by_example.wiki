@@ -50,6 +50,8 @@ Widget Reference ---------
     * [[SQL with QT]]: Databases with the QT SQL APIs
     * [[What We Know About QSqlQuery]]  
 
+    * [[What We Know About Progress Dialogs]]
+
 
 Code Like Real Python ---------  
 * [[]] 
