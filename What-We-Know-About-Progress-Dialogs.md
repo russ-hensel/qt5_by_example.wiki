@@ -24,13 +24,11 @@ We have several different examples that work around that problem, using one of t
 
 Issues:
 * We usually want to keep the user from kicking off the task a second time before the first has finished.
-* T he dialog should continue to update
+* The dialog should continue to update
 * The task may need references back to the GUI from which it launched 
 
 * [[What-We-Know-About-Progress-Dialogs]]
-* [[What-We-Know-About-ProgressDialogs-Two-Threads]]
-* [[What-We-Know-About-ProgressDialogs-One-Thread]]
-* [[What-We-Know-About-ProgressDialogs-Gui-Iterator]]
+ 
 
 
 
