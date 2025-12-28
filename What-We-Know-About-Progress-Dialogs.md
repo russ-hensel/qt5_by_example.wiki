@@ -11,6 +11,6 @@ We have several different examples that work around that problem, using one of t
 ** The task may need references back to the GUI from which it launched 
 
 * Implementations
-**[[What-We-Know-About-Progress-Dialogs]]
-** [[What-We-Know-About-Progress-DialogsOne-Thread]]
+**[[What-We-Know-About-Progress-Dialogs-Two-Threads]]
+** [[What-We-Know-About-Progress-Dialogs-One-Thread]]
 ** [[What-We-Know-About-Progress-Dialogs-Gui-Iterator]]
