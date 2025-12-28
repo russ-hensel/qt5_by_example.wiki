@@ -10,6 +10,7 @@ Issues:
 * T he dialog should continue to update
 * The task may need references back to the GUI from which it launched 
 
-* [[What-We-Know-About-ProgressDialogs]]
-* [[What-We-Know-About-ProgressDialogsOneThread]]
-* [[What-We-Know-About-ProgressDialogsGuiItterator]]
+* [[What-We-Know-About-Progress-Dialogs]]
+* [[What-We-Know-About-ProgressDialogs-Two-Threads]]
+* [[What-We-Know-About-ProgressDialogs-One-Thread]]
+* [[What-We-Know-About-ProgressDialogs-Gui-Iterator]]
