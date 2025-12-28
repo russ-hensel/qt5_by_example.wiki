@@ -1,3 +1,5 @@
+These pages are in process and are a mess.
+
 Progress dialogs are a problem because the task, which we hope is making progress, easily is busy enough to stop anything from happening on the GUI.
 
 We have several different examples that work around that problem, using one of two major approaches:
