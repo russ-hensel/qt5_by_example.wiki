@@ -1,5 +1,11 @@
-For more general information on Progress Dialogs and options see: * [[What-We-Know-About-Progress-Dialogs]]
+We have several implementations of progress dialogs, for general information see:
 
-For information Progress Dialogs that use the main gui as an itterator, stay here.
+* [[What-We-Know-About-Progress-Dialogs]]
 
-....
+For information Progress Dialogs that use the main gui as an iterator, stay here.
+
+* Features:
+    *  
+
+Not my favorite for reasons.  My favorite is: [[What We Know About Progress Dialogs One Thread]].
+ 
