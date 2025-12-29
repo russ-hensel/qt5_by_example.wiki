@@ -6,7 +6,6 @@ here will be a good place to learn a lot about Qt.
 The working title of the book is "What We Know about QT5".  This title because we are only going
 to cover what we have learned from writing QT applications and doing a bit of research.   There is a lot more to QT that we have not learned, yet.
 
-
 If you know something about QT and would like to contribute we are very open to that.
 
 This app is about QT5 which is nearing end of life.  When that happens we will convert to 
@@ -32,39 +31,30 @@ Tutorial ---------
 * [[Using QT Example Tabs]]
 * [[How to Use the Wat Inspector]]
 
-Widget Reference ---------  
-* [[Widget Reference]] Including ( and more use this link ) 
-    * [[What We Know About QPushButtons]]
-    * [[What We Know About QLineEdit]]
-    * [[What We Know About QCheckBox]]
-    * [[What We Know About QListWidget]]
-    * [[What We Know About QComboBox]]
-    * [[What We Know About QDateEdit]]
-    * [[What We Know About QLabel]]
-    * [[What We Know About QTextEdit]]] 
-    * [[What We Know About QGridLayout]]
-    * [[What We Know About QHBoxLayout and QHBoxLayout]]
+Basic Widget Reference ---------  
+* [[Widget Reference]] for the basic widgets like buttons.... and layouts
+ 
+ 
+Useful widgets for DB access ---------  
+    * [[SQL with QT]]: Databases with the QT SQL APIs
+
+
+
+Other Code of Interest 
+* [[Other Code of Interest ]] tabs below will be moved in time to this topic 
+    * [[Matplotlib Integration]]
+
+
+    * [[What We Know About Progress Dialogs]]
     * [[Parsing JSON]] with QT
     * [[Generating JSON]] with QT
 
-    * [[SQL with QT]]: Databases with the QT SQL APIs
-    * [[What We Know About QSqlQuery]]  
-
-    * [[What We Know About Progress Dialogs]]
-
-
 Code Like Real Python ---------  
-* [[]] 
-* [[Code Like Real Python]] 
+<!-- * [[Code Like Real Python]]    This text is hidden and won't appear in the rendered wiki -->
 * [[Building a GUI Desktop Calculator]]
 
 Code Based On Books ---------  
 * [[Fitz Book]] 
-
-Other Code of Interest 
-* [[Other Code of Interest ]]
-* [[Matplotlib Integration]]
-
 
 Hows This App Works Internals ---------  
 * [[QT5_By_Example Design]]
