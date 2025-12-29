@@ -43,8 +43,6 @@ Useful widgets for DB access ---------
 Other Code of Interest 
 * [[Other Code of Interest ]] tabs below will be moved in time to this topic 
     * [[Matplotlib Integration]]
-
-
     * [[What We Know About Progress Dialogs]]
     * [[Parsing JSON]] with QT
     * [[Generating JSON]] with QT
@@ -54,7 +52,7 @@ Code Like Real Python ---------
 * [[Building a GUI Desktop Calculator]]
 
 Code Based On Books ---------  
-* [[Fitz Book]] 
+* [[Fitz Book]] many tabs in app, document ion wip
 
 Hows This App Works Internals ---------  
 * [[QT5_By_Example Design]]
@@ -63,8 +61,6 @@ Hows This App Works Internals ---------
 * [[Code Descended from TabReBase]]  
 * [[Code Descended from TabBase]]  
 * [[Preferences]]  
-
-
 
 Notes for Authors  ---------  
 * [[Russ Notes]]: what it says
