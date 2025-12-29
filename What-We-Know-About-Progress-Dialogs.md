@@ -19,19 +19,8 @@ And here are our implementations:
     * [[What-We-Know-About-Progress-Dialogs-Two-Threads]]
     * [[What-We-Know-About-Progress-Dialogs-One-Thread]]
     * [[What-We-Know-About-Progress-Dialogs-Gui-Iterator]]
-
  
- 
-
-*Use a second thread for the task.
-*Use an iterator ( or similar ) and keep all the work in one thread.
-
-Issues:
-* We usually want to keep the user from kicking off the task a second time before the first has finished.
-* The dialog should continue to update
-* The task may need references back to the GUI from which it launched 
-
-* [[What-We-Know-About-Progress-Dialogs]]
+My approach favorite is: [[What We Know About Progress Dialogs One Thread]].
  
 
  
