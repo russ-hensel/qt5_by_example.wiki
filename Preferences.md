@@ -45,15 +45,14 @@ As usual in the application you should read the code, only the highest level exp
 
 
 Some complications in the object
-* __init__()    at bottom of file because generally should not be changed
-* mode_default()  sets up a default mode that should minimally work for everyone ( on linux ).  It's values may be overwritten by modes you invoke in choose_mode()External Editor
-* mode_new_user()  a mode that a new user may want to customize for them selves.
-* more i shoud document  
-
 * choose_mode()  at top because may be changed often by user -- chooses a mode for the application
 
+* mode_default()  sets up a default mode that should minimally work for everyone ( on linux ).  It's values may be overwritten by modes you invoke in choose_mode()  Read this code for more doc on what the parameters do.
+* mode_new_user()  a mode that a new user may want to customize for them selves.
+* __init__()    at bottom of file because generally should not be changed
+* there is more i should document  
 
-  * text_editor        name of system editor 
+ 
 
 
 
