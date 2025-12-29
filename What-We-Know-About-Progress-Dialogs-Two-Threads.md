@@ -9,4 +9,4 @@ If you are interested in a two thread approach, stay on this page.
 
 ......
 
-Not my favorite for reasons.  My favorite is: [[What We Know About Progress Dialogs One Thread]]
+Not my favorite for reasons.  My favorite is: [[What We Know About Progress Dialogs One Thread]].
