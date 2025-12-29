@@ -4,6 +4,13 @@ Status:
 
 There is lots of code, I think it all runs, but there are lots of flaws/unfinished parts.
 
+* Running, 
+* Infested with dead but harmless code.
+* Repo may be incomplete -- contact author if anything found missing
+* There are on the order of 40 tabs, but coverage of qt is still very incomplete.  Qt is big.
+
+
+
 *To install you really need a Python IDE and some familiarity with conda, pip, or uv.
 *Links to the wiki are incomplete and the text needs lots of work.
 *We have over 30 tabs, but full coverage of qt requires a lot more.
