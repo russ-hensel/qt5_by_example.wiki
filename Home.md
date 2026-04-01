@@ -8,9 +8,10 @@ to cover what we have learned from writing QT applications and doing a bit of re
 
 If you know something about QT and would like to contribute we are very open to that.
 
-This app is about QT5 which is nearing end of life.  When that happens we will convert to 
-some version of QT6 and keep this app as an archive and keep going on the new QT6_By_Example and
-What We Know about QT6
+This app is about QT5 which is nearing end of life.
+
+Early in 2026, we created "PyQT by example: What We Know about QT6" over at https://github.com/russ-hensel/pyqt_by_example by porting this project to QT6.
+As of this writing, that's where most active development is occurring.
 
 
 Introduction ---------  
